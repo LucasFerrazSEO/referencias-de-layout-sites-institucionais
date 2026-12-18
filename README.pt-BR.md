@@ -1,8 +1,8 @@
 [English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
-# referencias-de-sites-institucionais
+# referencias-de-layout-sites-institucionais
 
-[![Content: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Code: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE-CODE) [![validate](https://github.com/LucasFerrazSEO/referencias-de-sites-institucionais/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/referencias-de-sites-institucionais/actions/workflows/validate.yml)
+[![Content: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Code: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE-CODE) [![validate](https://github.com/LucasFerrazSEO/referencias-de-layout-sites-institucionais/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/referencias-de-layout-sites-institucionais/actions/workflows/validate.yml)
 
 Referências de sites e de **layout para sites institucionais**, lidas com o olhar de **SEO e Generative Engine Optimization (GEO)**. A lista tem 31 sites institucionais, com o que cada layout resolve, como se comporta no celular e quando usar como referência, mais o que o HTML de cada home entrega e um guia curto que junta design, Google e respostas das IAs.
 

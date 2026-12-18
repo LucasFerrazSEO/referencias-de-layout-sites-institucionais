@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
 type: dataset
-title: "referencias-de-sites-institucionais: layout references for institutional websites with SEO and Generative Engine Optimization (GEO) data"
+title: "referencias-de-layout-sites-institucionais: layout references for institutional websites with SEO and Generative Engine Optimization (GEO) data"
 abstract: "Commented list of 31 institutional websites by segment, with what each layout solves on desktop and on the phone, on-page data read from the HTML of each home, and a guide that joins design, Google and AI answers, with official sources. In English, Brazilian Portuguese and Spanish. By Lucas Ferraz."
 version: 1.0.0
 date-released: 2026-12-18
@@ -11,7 +11,7 @@ authors:
     orcid: "https://orcid.org/0009-0004-1265-7226"
     website: "https://lucasferraz.com"
 license: CC-BY-4.0
-repository-code: "https://github.com/LucasFerrazSEO/referencias-de-sites-institucionais"
+repository-code: "https://github.com/LucasFerrazSEO/referencias-de-layout-sites-institucionais"
 url: "https://lucasferraz.com"
 keywords:
   - sites-institucionais

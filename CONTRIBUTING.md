@@ -1,6 +1,6 @@
 # Contributing
 
-Corrections, broken links and new references are welcome through [GitHub Issues](https://github.com/LucasFerrazSEO/referencias-de-sites-institucionais/issues) or a pull request, in English, Portuguese or Spanish.
+Corrections, broken links and new references are welcome through [GitHub Issues](https://github.com/LucasFerrazSEO/referencias-de-layout-sites-institucionais/issues) or a pull request, in English, Portuguese or Spanish.
 
 ## What a reference needs
 

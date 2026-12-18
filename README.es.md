@@ -4,7 +4,7 @@
 
 [![Content: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Code: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE-CODE) [![validate](https://github.com/LucasFerrazSEO/referencias-de-sites-institucionais/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/referencias-de-sites-institucionais/actions/workflows/validate.yml)
 
-Referencias de **diseño para sitios web institucionales**, leídas con la mirada de **SEO y Generative Engine Optimization (GEO)**. La lista tiene 30 sitios institucionales, con lo que resuelve cada diseño, cómo se comporta en el móvil y cuándo usarlo como referencia, más lo que entrega el HTML de cada home y una guía corta que une diseño, Google y respuestas de las IA.
+Referencias de **diseño para sitios web institucionales**, leídas con la mirada de **SEO y Generative Engine Optimization (GEO)**. La lista tiene 31 sitios institucionales, con lo que resuelve cada diseño, cómo se comporta en el móvil y cuándo usarlo como referencia, más lo que entrega el HTML de cada home y una guía corta que une diseño, Google y respuestas de las IA.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
 
@@ -19,7 +19,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Verificado el | 2026-12-18 |
 | Autor | Lucas Ferraz ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com) |
 
-Las marcas son de sus dueños. No hay vínculo, patrocinio ni afirmación de autoría. No se copió ninguna imagen, texto, logotipo o código de los sitios, solo enlaces y descripciones escritas para esta lista.
+Las marcas son de sus dueños. No hay patrocinio. Uno de los sitios, el de Clínica Anjos da Vida, fue creado por Lucas Ferraz SEO, agencia del autor de esta lista ([caso, en portugués](https://lucasferrazseo.com/cases/case-site-clinica-de-recuperacao-anjos-da-vida/)). Con los demás no hay vínculo ni afirmación de autoría. No se copió ninguna imagen, texto, logotipo o código de los sitios, solo enlaces y descripciones escritas para esta lista.
 
 ## Contenido
 
@@ -55,6 +55,7 @@ Las marcas son de sus dueños. No hay vínculo, patrocinio ni afirmación de aut
 | [Portal do Sorriso](https://www.portaldosorriso.com.br/), varias páginas | Clínica dental | Abre con el rostro y el nombre de los dentistas, enumera las molestias en palabras del paciente antes de los tratamientos y muestra registro y formación junto a cada profesional | Equipo, prueba, botón de cita y dirección caben en la primera pantalla | Clínicas en las que la elección depende de quién atiende |
 | [Larissa Caramaschi](https://larissacaramaschi.com/), varias páginas | Psicología clínica | Entra por la pregunta que se hace la familia, no por el nombre del servicio, con búsqueda y control del tamaño del texto en la cabecera de un sitio con mucha lectura | Barra inferior fija con accesos por tema y el botón de cita al alcance del pulgar | Profesionales que publican mucho y necesitan organizar contenido y contacto en la misma home |
 | [Parsley Health](https://www.parsleyhealth.com/), varias páginas | Medicina funcional | Precio abierto en dos tarjetas contiguas, línea de tiempo de lo que pasa después de la adhesión y serifa ligera sobre beige en lugar de la foto de consultorio | La duda sobre el seguro tiene su propia franja arriba, y el botón de adhesión queda en la cabecera | Servicios por suscripción o con precio cerrado |
+| [Clínica Anjos da Vida](https://clinicaanjosdavida.com.br/), varias páginas | Clínica de rehabilitación de adicciones | Título con el tema y la región al lado de un formulario de dos campos, franja de cuatro tarjetas con los datos básicos justo debajo y dudas de la familia como título de las secciones | Título y resumen vienen antes del formulario, con botones de WhatsApp y de llamada fijos abajo | Servicios delicados, en los que la familia investiga mucho antes del primer contacto |
 | [Bond Vet](https://bondvet.com/), varias páginas | Clínicas veterinarias | Home corta en torno a horario, lugar y cita, con la disponibilidad del día como primer elemento del menú y el detalle en las páginas internas | El botón de cita queda visible en la cabecera, junto al menú | Redes con varias unidades y demanda urgente |
 | [Clínica Vettis](https://vettis.com.br/), varias páginas | Clínica veterinaria 24 h | Un teléfono por unidad en la franja superior, dos unidades en tarjetas contiguas con dirección y cuadrícula de servicios con iconos del mismo estilo | Ciudad, atención 24 h y botón de cita en la primera pantalla | Negocios locales con urgencias y más de una dirección |
 <!-- END:sites-health -->
@@ -180,18 +181,18 @@ La lectura siguiente es el retrato de una fecha, hecha con una única petición 
 <!-- BEGIN:totals -->
 | Verificación en la home | Sitios |
 |---|---|
-| `<title>` con más de 60 caracteres | 13 de 30 |
-| Sin meta description | 3 de 30 |
-| Sin H1 en el HTML | 5 de 30 |
-| Más de un H1 | 5 de 30 |
-| Encabezados que saltan un nivel, como de H2 a H5 | 10 de 30 |
-| Sin canonical | 6 de 30 |
-| Sin `lang` en `<html>` | 2 de 30 |
-| Menos de 100 palabras de texto en el HTML sin JavaScript | 2 de 30 |
-| Sin JSON-LD | 8 de 30 |
-| Con JSON-LD, pero sin un tipo que describa la organización o la persona | 4 de 30 |
-| Sin robots.txt | 2 de 30 |
-| Sin sitemap XML localizado | 2 de 30 |
+| `<title>` con más de 60 caracteres | 13 de 31 |
+| Sin meta description | 3 de 31 |
+| Sin H1 en el HTML | 5 de 31 |
+| Más de un H1 | 5 de 31 |
+| Encabezados que saltan un nivel, como de H2 a H5 | 10 de 31 |
+| Sin canonical | 6 de 31 |
+| Sin `lang` en `<html>` | 2 de 31 |
+| Menos de 100 palabras de texto en el HTML sin JavaScript | 2 de 31 |
+| Sin JSON-LD | 8 de 31 |
+| Con JSON-LD, pero sin un tipo que describa la organización o la persona | 4 de 31 |
+| Sin robots.txt | 2 de 31 |
+| Sin sitemap XML localizado | 2 de 31 |
 <!-- END:totals -->
 
 Algunos de estos puntos pesan menos de lo que parece. Google afirma que [no hay límite para la meta description](https://developers.google.com/search/docs/appearance/snippet) y que, para la Búsqueda, [no importa si los encabezados están fuera de orden](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), aunque el orden ayuda a quien usa lector de pantalla. Un sitio de hasta unas 500 páginas bien enlazadas entre sí [puede prescindir del sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview).
@@ -207,6 +208,7 @@ Title y description están en número de caracteres. Palabras cuenta el texto en
 | Portal do Sorriso | 65 | 152 | 3 | 74 | sí | `pt` | 7033 | Dentist, Person | sí | sí |
 | Larissa Caramaschi | 48 | 158 | 1 | 53 | sí | `pt-BR` | 3553 | MedicalBusiness, Organization, Person | sí | sí |
 | Parsley Health | 81 | 171 | 1 | 39 | sí | `en` | 1603 | MedicalOrganization, Organization, Person | sí | sí |
+| Clínica Anjos da Vida | 53 | 144 | 1 | 43 | sí | `pt-BR` | 2983 | MedicalBusiness, Organization, Person | sí | sí |
 | Bond Vet | 65 | 113 | 1 | 11 | sí | `en` | 297 | VeterinaryCare | sí | sí |
 | Clínica Vettis | 62 | 142 | 1 | 27 | sí | `pt-BR` | 1207 | LocalBusiness, Organization | sí | sí |
 | Monacci Advogados | 67 | 156 | 1 | 18 | sí | `pt-BR` | 642 | LegalService | sí | sí |

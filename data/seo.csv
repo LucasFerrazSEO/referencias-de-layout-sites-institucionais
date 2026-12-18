@@ -1,0 +1,31 @@
+id,title_chars,description_chars,h1,other_headings,heading_jumps,canonical,lang,words,jsonld,main_types,robots_txt,sitemap
+portal-do-sorriso,65,152,3,74,4,True,pt,7033,City CollegeOrUniversity ContactPoint Dentist EducationalOrganization GeoCoordinates OpeningHoursSpecification Person Place PostalAddress PropertyValue,Dentist Person,True,True
+larissa-caramaschi,48,158,1,53,0,True,pt-BR,3553,AdministrativeArea Answer BreadcrumbList City CollegeOrUniversity ContactPoint Country EducationalOccupationalCredential FAQPage ListItem MedicalBusiness Offer OfferCatalog OpeningHoursSpecification Organization Person PostalAddress Question Quotation SpeakableSpecification WebPage WebSite,MedicalBusiness Organization Person,True,True
+parsley-health,81,171,1,39,0,True,en,1603,Answer ContactPoint FAQPage ImageObject MedicalOrganization Organization Person Question,MedicalOrganization Organization Person,True,True
+bond-vet,65,113,1,11,1,True,en,297,Offer Place Service VeterinaryCare,VeterinaryCare,True,True
+vettis,62,142,1,27,0,True,pt-BR,1207,BreadcrumbList EntryPoint GeoCoordinates ImageObject ListItem LocalBusiness OpeningHoursSpecification Organization PostalAddress PropertyValueSpecification ReadAction SearchAction WebPage WebSite,LocalBusiness Organization,True,True
+monacci,67,156,1,18,0,True,pt-BR,642,LegalService PostalAddress,LegalService,True,True
+feltrim-correa,56,111,1,31,0,True,pt-BR,681,Answer ContactPoint Country EducationalOccupationalCredential EducationalOrganization FAQPage ImageObject LegalService Organization Person PostalAddress PropertyValue Question ReadAction SearchAction WebPage WebSite,LegalService Organization Person,True,True
+locatelli,43,0,1,13,1,True,pt-BR,209,,,True,True
+maragno-pereira,62,155,1,19,0,True,pt-BR,1007,AdministrativeArea City Country LegalService Person PostalAddress WebSite,LegalService Person,True,True
+balaio,66,405,2,12,3,True,pt-BR,693,BreadcrumbList ListItem Organization WebPage WebSite,Organization,True,True
+ja8,69,246,1,2,0,True,pt-BR,38,,,True,True
+ravi-engenharia,55,137,0,12,0,True,pt-br,505,ContactPoint Organization WebSite,Organization,True,True
+quasar,22,111,7,108,2,False,pt-br,1233,,,True,True
+m5-group,55,154,1,42,0,True,pt-BR,1596,Answer FAQPage GeoCoordinates LocalBusiness Offer OfferCatalog OpeningHoursSpecification PostalAddress Question Service,LocalBusiness,True,True
+spdedetizacao,62,162,0,0,0,False,en,0,LocalBusiness PostalAddress,LocalBusiness,True,True
+joele-frank,68,187,1,10,0,False,en,345,Thing WebSite,,True,True
+cercred,50,0,1,22,1,False,pt-BR,399,,,False,False
+if-tecnologia,13,541,3,73,8,False,,972,,,False,False
+dc-producoes,56,174,1,15,1,True,pt-BR,956,AggregateRating Answer City ContactPoint Country EventPlanner FAQPage GeoCoordinates ImageObject Offer OfferCatalog OpeningHoursSpecification Person PostalAddress ProfessionalService Question Rating Review Service State WebSite,ProfessionalService Person,True,True
+bonville,63,149,1,26,0,True,pt-BR,1043,Answer DryCleaningOrLaundry FAQPage GeoCircle GeoCoordinates Offer OfferCatalog Place PostalAddress Question Service WebSite,DryCleaningOrLaundry,True,True
+batolli-beauty,43,120,1,17,0,True,pt-BR,786,BreadcrumbList EntryPoint ImageObject ListItem Organization PropertyValueSpecification ReadAction SearchAction WebPage WebSite,Organization,True,True
+xodo-de-minas,57,35,1,20,0,True,pt-BR,559,BreadcrumbList EntryPoint ImageObject ListItem PropertyValueSpecification ReadAction SearchAction WebPage WebSite,,True,True
+weego,120,0,0,17,0,True,pt-BR,884,,,True,True
+maria-brasileira,64,151,1,16,0,True,pt,622,ImageObject NewsArticle Organization PostalAddress Store WebPage,Store Organization,True,True
+cnsd,44,109,0,74,0,True,pt-BR,1642,BreadcrumbList EntryPoint ImageObject ListItem PropertyValueSpecification ReadAction SearchAction WebPage WebSite,,True,True
+lar-jesus,27,136,1,27,1,True,pt-br,1613,ContactPoint NGO Organization PostalAddress WebSite,NGO Organization,True,True
+farm-africa,47,149,1,44,0,True,en-GB,917,BreadcrumbList EntryPoint ImageObject ListItem PropertyValueSpecification ReadAction SearchAction WebPage WebSite,,True,True
+galaretto,53,91,1,17,3,True,pt-BR,1131,Article ImageObject LocalBusiness Organization Person SearchAction WebPage WebSite,LocalBusiness Organization Person,True,True
+eduardo-kobra,13,272,0,26,0,True,pt-br,168,,,True,True
+donuts,6,211,7,9,0,False,,784,,,True,True

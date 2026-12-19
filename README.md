@@ -6,7 +6,7 @@
 
 Layout references for **corporate and institutional websites**, read with the eyes of **SEO and Generative Engine Optimization (GEO)**. The list has 31 institutional websites, with what each layout solves, how it behaves on the phone and when to use it as a reference, plus what the HTML of each home delivers and a short guide that joins design, Google and AI answers.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -17,7 +17,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | What it includes | 7 groups of segments, reading on desktop and on the phone, HTML data of each home, guide by section, what not to copy, checklist and FAQ |
 | Data | [`data/sites.json`](data/sites.json), [`data/seo.json`](data/seo.json) and CSV versions |
 | Checked on | 2026-12-18 |
-| Author | Lucas Ferraz ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com) |
+| Author | Lucas Ferraz |
 
 The brands belong to their owners. There is no sponsorship. One of the sites, Clínica Anjos da Vida, was built by Lucas Ferraz SEO, the agency of the author of this list ([case, in Portuguese](https://lucasferrazseo.com/cases/case-site-clinica-de-recuperacao-anjos-da-vida/)). With the others there is no affiliation or claim of authorship. No image, text, logo or code was copied from the sites, only links and descriptions written for this list.
 
@@ -315,10 +315,9 @@ The sources linked along the text complete this list.
 
 ## Learn more
 
-These pages are written in Brazilian Portuguese.
+This page is written in Brazilian Portuguese.
 
 - [What an institutional website is](https://lucasferrazseo.com/blog/sites-para-empresas/site-institucional/)
-- [Website creation](https://lucasferrazseo.com/servicos/criacao-de-sites/) by Lucas Ferraz SEO
 
 ## Related repositories
 

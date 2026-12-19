@@ -6,7 +6,7 @@
 
 Referencias de **diseño para sitios web institucionales**, leídas con la mirada de **SEO y Generative Engine Optimization (GEO)**. La lista tiene 31 sitios institucionales, con lo que resuelve cada diseño, cómo se comporta en el móvil y cuándo usarlo como referencia, más lo que entrega el HTML de cada home y una guía corta que une diseño, Google y respuestas de las IA.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## Resumen
 
@@ -17,7 +17,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Qué incluye | 7 grupos de segmentos, lectura en escritorio y en el móvil, datos del HTML de cada home, guía por sección, qué no copiar, checklist y FAQ |
 | Datos | [`data/sites.json`](data/sites.json), [`data/seo.json`](data/seo.json) y las versiones en CSV |
 | Verificado el | 2026-12-18 |
-| Autor | Lucas Ferraz ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com) |
+| Autor | Lucas Ferraz |
 
 Las marcas son de sus dueños. No hay patrocinio. Uno de los sitios, el de Clínica Anjos da Vida, fue creado por Lucas Ferraz SEO, agencia del autor de esta lista ([caso, en portugués](https://lucasferrazseo.com/cases/case-site-clinica-de-recuperacao-anjos-da-vida/)). Con los demás no hay vínculo ni afirmación de autoría. No se copió ninguna imagen, texto, logotipo o código de los sitios, solo enlaces y descripciones escritas para esta lista.
 
@@ -315,10 +315,9 @@ Las fuentes enlazadas a lo largo del texto completan esta lista.
 
 ## Para leer más
 
-Estas páginas están escritas en portugués de Brasil.
+Esta página está escrita en portugués de Brasil.
 
 - [Qué es un sitio institucional](https://lucasferrazseo.com/blog/sites-para-empresas/site-institucional/)
-- [Creación de sitios](https://lucasferrazseo.com/servicos/criacao-de-sites/) por Lucas Ferraz SEO
 
 ## Repositorios relacionados
 

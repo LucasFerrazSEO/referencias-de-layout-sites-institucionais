@@ -6,7 +6,7 @@
 
 Referências de sites e de **layout para sites institucionais**, lidas com o olhar de **SEO e Generative Engine Optimization (GEO)**. A lista tem 31 sites institucionais, com o que cada layout resolve, como se comporta no celular e quando usar como referência, mais o que o HTML de cada home entrega e um guia curto que junta design, Google e respostas das IAs.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Visão geral
 
@@ -17,7 +17,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | O que inclui | 7 grupos de segmentos, leitura em desktop e no celular, dados do HTML de cada home, guia por seção, o que não copiar, checklist e FAQ |
 | Dados | [`data/sites.json`](data/sites.json), [`data/seo.json`](data/seo.json) e as versões em CSV |
 | Conferido em | 2026-12-18 |
-| Autor | Lucas Ferraz ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com) |
+| Autor | Lucas Ferraz |
 
 As marcas são dos seus donos. Não há patrocínio. Um dos sites, o da Clínica Anjos da Vida, foi criado pela Lucas Ferraz SEO, agência do autor desta lista ([case](https://lucasferrazseo.com/cases/case-site-clinica-de-recuperacao-anjos-da-vida/)). Com os demais não há vínculo nem afirmação de autoria. Nenhuma imagem, texto, logotipo ou código foi copiado dos sites, só links e descrições escritas para esta lista.
 
@@ -316,7 +316,6 @@ As fontes com link ao longo do texto completam esta lista.
 ## Para ler mais
 
 - [O que é site institucional](https://lucasferrazseo.com/blog/sites-para-empresas/site-institucional/)
-- [Criação de sites](https://lucasferrazseo.com/servicos/criacao-de-sites/) pela Lucas Ferraz SEO
 
 ## Repositórios relacionados
 
